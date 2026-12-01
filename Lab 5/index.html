@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Forbidden Room | NISRA Web I CTF</title>
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+  <header class="topbar"><span class="brand">NISRA <span>/ WEB I</span></span><span class="mini">LOCAL CTF · LAB 5</span></header>
+  <main class="wrap">
+    <div class="eyebrow" id="stage">CHALLENGE 5 <span class="points">150 PTS</span></div>
+    <h1>The Forbidden Room</h1>
+    <div id="entry">
+      <p class="story">在 Cobra Tech 的總部深處，有一間禁止一般員工進入的秘密房間。據說，房間裡存放著公司最重要的機密。為了防止外人闖入，工程師設計了一套嚴格的驗證機制，並自信地宣稱：「沒有獲得許可的人，絕對不可能進入這裡。」你能挑戰這道看似牢不可破的防線嗎？</p>
+      <form action="/verify" method="post" id="verification" class="panel room">
+        <div class="room-icon" aria-hidden="true">▣</div>
+        <h2>Administrator Verification</h2>
+        <p>Restricted area. Authorized personnel only.</p>
+        <label for="admin-password">Password</label>
+        <input type="password" name="password" id="admin-password" placeholder="Enter password" autocomplete="off">
+        <button type="submit">Unlock Room</button>
+        <p id="room-message" class="error-msg" aria-live="polite">{{message}}</p>
+      </form>
+    </div>
+    <form id="secretForm" action="/demo" method="post"><button type="submit">展示旗標</button></form>
+  </main>
+  <footer>Web I Final CTF · Offline training</footer>
+</body>
+</html>
+
+
